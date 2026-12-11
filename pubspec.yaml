@@ -34,7 +34,7 @@ environment:
 dependencies:
   # The sheet -> ARB -> Dart generator. A regular dependency so `dart run sheety_localization:…`
   # resolves in every consumer.
-  sheety_localization: ^0.6.0
+  sheety_localization: ">=0.6.0 <0.9.0"
   googleapis: ">=14.0.0 <16.0.0"
   googleapis_auth: ^2.0.0
   meta: ^1.16.0
